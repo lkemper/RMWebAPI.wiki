@@ -1,10 +1,6 @@
 # Welcome to the RMWebAPI wiki!
-1. [[Page 1|https://github.com/lkemper/RMWebAPI/wiki/Page-1]]
-1. Page 2
 
-* Item 1
-* Item 2
-
+Go to [[Page 1|https://github.com/lkemper/RMWebAPI/wiki/Page-1]] for more information about something very interesting.
 
          public MailMessage BuildEmail(AlertDetails alertDetail)
         {
