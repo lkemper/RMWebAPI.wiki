@@ -1,1 +1,0 @@
-This is text in Item 1
