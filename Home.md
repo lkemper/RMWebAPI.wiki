@@ -1,5 +1,5 @@
 # Welcome to the RMWebAPI wiki!
-1. [[Page 1|internal-ref]]
+1. [[Page 1|https://github.com/lkemper/RMWebAPI.wiki.git]]
 1. Page 2
 
 * Item 1
